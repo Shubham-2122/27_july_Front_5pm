@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react'
 import AHeader from '../Acoman/AHeader'
 import APageHead from '../Acoman/APageHead'
 import axios from 'axios'
+import { toast } from 'react-toastify'
 
 function ServiceManage() {
 
@@ -44,6 +45,7 @@ function ServiceManage() {
         try {
             const res = await axios.delete(`http://localhost:3000/services/${id}`)
             console.log("Delete Service success")
+            toast.success("Delete Service success")
             fetchdata()
 
         } catch (error) {

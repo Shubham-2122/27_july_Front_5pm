@@ -14,10 +14,12 @@ import Dashbaord from './Admin/Apages/Dashbaord';
 import ServiceManage from './Admin/Apages/ServiceManage';
 import ServiceAdd from './Admin/Apages/ServiceAdd';
 import DocotorsManage from './Admin/Apages/DocotorsManage';
+import Alogin from './Admin/Apages/Alogin';
+import { Slide, ToastContainer } from 'react-toastify';
 
 function App() {
 
-   useEffect(() => {
+  useEffect(() => {
     if (window.AOS) {
       window.AOS.init();
     }
@@ -25,28 +27,44 @@ function App() {
 
   return (
     <BrowserRouter>
-        <Routes>
-          <Route path='/' element={<Home />} />
-          <Route path='/about' element={<About />} />
-          <Route path='/department' element={<Department />} />
-          <Route path='/service' element={<Services />} />
-          <Route path='/servicedetails' element={<ServiceDetails />} />
-          <Route path='/doctors' element={<Doctors />} />
-          <Route path='/departmentdetails' element={<DepartmentDetails />} />
-          <Route path='/contact' element={<Contact />} />
-          <Route path='/appointment' element={<Appointment />} />
 
-          <Route path='*' element={<NotFound />} />
+      <ToastContainer
+        position="top-right"
+        autoClose={3000}
+        hideProgressBar={false}
+        newestOnTop={false}
+        closeOnClick={false}
+        rtl={false}
+        pauseOnFocusLoss
+        draggable
+        pauseOnHover
+        theme="light"
+        transition={Slide}
+      />
+
+      <Routes>
+        <Route path='/' element={<Home />} />
+        <Route path='/about' element={<About />} />
+        <Route path='/department' element={<Department />} />
+        <Route path='/service' element={<Services />} />
+        <Route path='/servicedetails' element={<ServiceDetails />} />
+        <Route path='/doctors' element={<Doctors />} />
+        <Route path='/departmentdetails' element={<DepartmentDetails />} />
+        <Route path='/contact' element={<Contact />} />
+        <Route path='/appointment' element={<Appointment />} />
+
+        <Route path='*' element={<NotFound />} />
 
 
-          {/* /adminrouter */}
+        {/* /adminrouter */}
 
-          <Route path='/dash' element={<Dashbaord />} />
-          <Route path='/servicemange' element={<ServiceManage />} />
-          <Route path='/serviceadd' element={<ServiceAdd />} />
-          <Route path='/doctorsmanage' element={<DocotorsManage />} />
+        <Route path='/dash' element={<Dashbaord />} />
+        <Route path='/servicemange' element={<ServiceManage />} />
+        <Route path='/serviceadd' element={<ServiceAdd />} />
+        <Route path='/doctorsmanage' element={<DocotorsManage />} />
+        <Route path='/alogin' element={<Alogin />} />
 
-        </Routes>
+      </Routes>
     </BrowserRouter>
   )
 }
