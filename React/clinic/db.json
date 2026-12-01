@@ -34,6 +34,13 @@
       "email": "user@gmail.com",
       "password": "4321",
       "status": "block"
+    },
+    {
+      "id": "AIZIVWK5xDw",
+      "name": "shubham",
+      "email": "shubhamjadav.tops@gmail.com",
+      "password": "123456",
+      "status": "unblock"
     }
   ],
   "services": [

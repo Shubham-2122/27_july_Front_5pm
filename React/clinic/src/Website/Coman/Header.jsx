@@ -1,7 +1,24 @@
-import React from 'react'
-import { NavLink } from 'react-router-dom'
+import React, { useEffect } from 'react'
+import { Link, NavLink, useNavigate } from 'react-router-dom'
+import { toast } from 'react-toastify'
 
 function Header() {
+
+      const redirect = useNavigate()
+
+    useEffect(()=>{
+     if(!localStorage.getItem("Uid")) {
+        redirect("/Ulogin")
+     }  
+    })
+
+    const alogout=()=>{
+        localStorage.removeItem("Uid")
+        localStorage.removeItem("Uname")
+        toast.success("Users logout Successfully")
+        redirect("/login")
+    }
+
     return (
         <div>
             <header id="header" className="header fixed-top">
@@ -30,6 +47,30 @@ function Header() {
                                 </li>
                               
                                 <li><NavLink to="/contact" >Contact</NavLink></li>
+                                
+                                    {
+                                        (()=>{
+                                            if(localStorage.getItem("Uid")){
+                                                return(
+                                                    <li><Link>Hello {localStorage.getItem("Uname")}</Link  ></li>
+                                                )
+                                            }
+                                        })()
+                                    }
+                                    {
+                                        (()=>{
+                                            if(localStorage.getItem("Uid")){
+                                                return(
+                                                      <li><Link onClick={alogout}>Logout</Link></li>
+                                                )
+                                            }
+                                            else{
+                                                return(
+                                                    <li><Link to="/login">login</Link  ></li>
+                                                )
+                                            }
+                                        })()
+                                    }
                             </ul>
                             <i className="mobile-nav-toggle d-xl-none bi bi-list" />
                         </nav>

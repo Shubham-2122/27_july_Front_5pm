@@ -16,6 +16,8 @@ import ServiceAdd from './Admin/Apages/ServiceAdd';
 import DocotorsManage from './Admin/Apages/DocotorsManage';
 import Alogin from './Admin/Apages/Alogin';
 import { Slide, ToastContainer } from 'react-toastify';
+import Login from './Website/Pages/Login';
+import Register from './Website/Pages/Register';
 
 function App() {
 
@@ -52,6 +54,8 @@ function App() {
         <Route path='/departmentdetails' element={<DepartmentDetails />} />
         <Route path='/contact' element={<Contact />} />
         <Route path='/appointment' element={<Appointment />} />
+        <Route path='/login' element={<Login />} />
+        <Route path='/newuser' element={<Register />} />
 
         <Route path='*' element={<NotFound />} />
 
