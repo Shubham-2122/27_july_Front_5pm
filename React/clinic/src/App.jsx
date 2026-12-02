@@ -18,6 +18,7 @@ import Alogin from './Admin/Apages/Alogin';
 import { Slide, ToastContainer } from 'react-toastify';
 import Login from './Website/Pages/Login';
 import Register from './Website/Pages/Register';
+import Editrofile from './Website/Pages/Editrofile';
 
 function App() {
 
@@ -56,6 +57,7 @@ function App() {
         <Route path='/appointment' element={<Appointment />} />
         <Route path='/login' element={<Login />} />
         <Route path='/newuser' element={<Register />} />
+         <Route path='/edituser' element={<Editrofile />} />
 
         <Route path='*' element={<NotFound />} />
 

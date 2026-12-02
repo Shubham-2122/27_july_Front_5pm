@@ -52,7 +52,7 @@ function Header() {
                                         (()=>{
                                             if(localStorage.getItem("Uid")){
                                                 return(
-                                                    <li><Link>Hello {localStorage.getItem("Uname")}</Link  ></li>
+                                                    <li><Link to="/edituser">Hello {localStorage.getItem("Uname")}</Link  ></li>
                                                 )
                                             }
                                         })()
