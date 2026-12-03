@@ -19,6 +19,7 @@ import { Slide, ToastContainer } from 'react-toastify';
 import Login from './Website/Pages/Login';
 import Register from './Website/Pages/Register';
 import Editrofile from './Website/Pages/Editrofile';
+import UserManage from './Admin/Apages/UserManage';
 
 function App() {
 
@@ -69,6 +70,7 @@ function App() {
         <Route path='/serviceadd' element={<ServiceAdd />} />
         <Route path='/doctorsmanage' element={<DocotorsManage />} />
         <Route path='/alogin' element={<Alogin />} />
+        <Route path='/usermanage' element={<UserManage />} />
 
       </Routes>
     </BrowserRouter>

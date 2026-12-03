@@ -19,14 +19,14 @@
       "name": "jay",
       "email": "jay@gmail.com",
       "password": "123456",
-      "status": "unblock"
+      "status": "block"
     },
     {
       "id": "2",
       "name": "nirav",
       "email": "nirav@gmail.com",
       "password": "123456",
-      "status": "block"
+      "status": "unblock"
     },
     {
       "id": "3",

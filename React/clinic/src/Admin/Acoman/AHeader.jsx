@@ -33,7 +33,7 @@ function AHeader() {
                             </NavLink>
                             <nav id="navmenu" className="navmenu">
                                 <ul>
-                                    {/* <li><NavLink to="/" className="">Home</NavLink></li> */}
+                                    <li><NavLink to="/usermanage" className="">User Manage</NavLink></li>
                                     {/* <li><NavLink to="/about" >About</NavLink></li>
                                 <li><NavLink to="/department" >Departments</NavLink></li> */}
                                     <li className="dropdown"><a href="#"><span>Services</span> <i className="bi bi-chevron-down toggle-dropdown" /></a>
