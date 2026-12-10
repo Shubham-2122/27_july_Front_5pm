@@ -1,0 +1,43 @@
+Redux : Javscript lib : state mangement
+
+Redux : logic reduce
+ 
+Redux-react  : single store
+	     : toolkit : flow
+
+redux-aegul : multiple store 
+
+
+React-redux
+ 
+Store : bookshop store 
+Action : User name
+reducer : Shopkepper
+
+redux-toolkit(rtk)
+Store - single store
+Slice - action+reducer
+	
+
+React-redux : 
+useContext ===> useselector : state access 
+usereducer ===> useDispatch : Function access
+
+1) npm install @reduxjs/toolkit react-redux
+
+2) store create
+import { configureStore } from "@reduxjs/toolkit";
+
+export const  store = configureStore({
+    reducer:{}
+})
+
+
+
+
+
+
+
+
+
+
