@@ -1,11 +1,15 @@
 import React from 'react'
-import CounterData from './Coponent/CounterData'
+import Todolist from './Coponent/Todolist'
+import TodoADD from './Coponent/TodoADD'
+// import CounterData from './Coponent/CounterData'
 
 function App() {
   return (
     <div>
       {/* <h1>Hello Redux app</h1> */}
-      <CounterData />
+      {/* <CounterData /> */}
+      <TodoADD />
+      <Todolist />
     </div>
   )
 }
